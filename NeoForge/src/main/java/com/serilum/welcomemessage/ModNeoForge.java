@@ -1,7 +1,7 @@
 package com.serilum.welcomemessage;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.welcomemessage.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.welcomemessage.neoforge.events.NeoForgeWorldJoinEvent;
 import com.serilum.welcomemessage.util.Reference;

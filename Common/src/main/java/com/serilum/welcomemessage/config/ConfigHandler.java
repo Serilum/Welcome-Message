@@ -1,6 +1,6 @@
 package com.serilum.welcomemessage.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.welcomemessage.util.Reference;
 
 import java.util.Arrays;

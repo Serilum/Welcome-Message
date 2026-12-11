@@ -1,7 +1,7 @@
 package com.serilum.welcomemessage.events;
 
-import com.natamus.collective.functions.ColourFunctions;
-import com.natamus.collective.functions.MessageFunctions;
+import com.serilum.collective.functions.ColourFunctions;
+import com.serilum.collective.functions.MessageFunctions;
 import com.serilum.welcomemessage.config.ConfigHandler;
 import net.minecraft.ChatFormatting;
 import net.minecraft.server.MinecraftServer;

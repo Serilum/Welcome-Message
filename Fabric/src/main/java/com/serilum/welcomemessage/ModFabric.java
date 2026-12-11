@@ -1,8 +1,8 @@
 package com.serilum.welcomemessage;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectivePlayerEvents;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectivePlayerEvents;
 import com.serilum.welcomemessage.events.WorldJoinEvent;
 import com.serilum.welcomemessage.util.Reference;
 import net.fabricmc.api.ModInitializer;
