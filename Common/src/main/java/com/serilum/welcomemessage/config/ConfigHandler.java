@@ -12,6 +12,7 @@ public class ConfigHandler extends DuskConfig {
 
 	@Entry public static boolean onlyRunOnDedicatedServers = true;
 	@Entry public static boolean sendEmptyLineBeforeFirstMessage = true;
+	@Entry public static boolean parseMessageTranslationKeys = true;
 	@Entry public static String messageOneText = "Welcome to the server!";
 	@Entry(min = 0, max = 15) public static int messageOneColourIndex = 2;
 	@Entry public static String messageOneOptionalURL = "";
@@ -28,6 +29,9 @@ public class ConfigHandler extends DuskConfig {
 		));
 		configMetaData.put("sendEmptyLineBeforeFirstMessage", Arrays.asList(
 			"Whether an empty line should be send before to first message to separate the welcome from other chat messages that might be sent."
+		));
+		configMetaData.put("parseMessageTranslationKeys", Arrays.asList(
+			"Whether a message text that is a translation key is shown translated. Normal text shows as written."
 		));
 		configMetaData.put("messageOneText", Arrays.asList(
 			"The first message a player will receive when joining the world. Can be left empty."

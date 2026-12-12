@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "welcomemessage",
-  "version": "2.9",
+  "version": "3.0",
 
   "name": "Welcome Message",
   "description": "An easy to configure welcome message mod for players after login with URL support.",
@@ -23,7 +23,7 @@
     "fabric-api": "*",
     "minecraft": ">=26.4",
     "java": ">=25",
-    "collective": ">=8.92"
+    "collective": ">=8.96"
   },
 
   "custom": {
